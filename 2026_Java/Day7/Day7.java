@@ -74,6 +74,7 @@ public class Day7 {
         return coordinates.get(objective);
     }
 
+    record Coordinate(long x, long y) {
+    }
 
-record Coordinate(long x, long y) {
 }
